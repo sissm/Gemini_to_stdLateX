@@ -1,0 +1,5 @@
+{
+  "name": "Gemini LaTeX PDF Pro",
+  "description": "Convert Gemini chat logs to professional LaTeX documents and PDFs with XeLaTeX support for Chinese characters.",
+  "requestFramePermissions": []
+}
